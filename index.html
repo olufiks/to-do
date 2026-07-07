@@ -29,27 +29,33 @@
                 <input class="task-input" type="text" placeholder="Add a new task...">
                 <button>Add Task</button>
         </div>
-        <div class="filter-buttons">
-            <button >All</button>
-            <button >Pending</button>
-            <button >Completed</button>
+        <div class="filter">
+            <div class="filter-buttons">
+                <button >All</button>
+                <button >Pending</button>
+                <button >Completed</button>
+            </div>
         </div>
         <div class="task-list">
             <div class="task">
                 <input type="checkbox" class="task1">
                 <label for="task1">Draft the upload.init endpoint spec</label>
+                <button class="delete">🗑</button>
             </div>
             <div class="task">
                 <input type="checkbox" class="task2">
                 <label for="task2">Add HMAC verification to webhook route</label>
+                <button class="delete">🗑</button>
             </div>
             <div class="task">
                 <input type="checkbox" class="task3">
                 <label for="task3">Write migration for upload_session table</label>
+                <button class="delete">🗑</button>
             </div>
             <div class="task">
                 <input type="checkbox" class="task4">
                 <label for="task4">Scaffold the Hono upload service</label>
+                <button class="delete">🗑</button>
             </div>
 
         </div>
