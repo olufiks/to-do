@@ -8,6 +8,9 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">
+            <i class="fa-regular fa-moon"></i>
+        </button>
         <div id="container">
             <div class="heading">
             <h2>WORKSPACE</h2>
@@ -32,10 +35,10 @@
                 <button>Add Task</button>
         </div>
         <div class="filter">
-            <div class="filter-buttons">
-                <button >All</button>
-                <button >Pending</button>
-                <button >Completed</button>
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
             </div>
         </div>
         <div class="task-list">
@@ -70,5 +73,6 @@
 
         </div>
         </div>
+    <script src="script.js"></script>
     </body>
 </html>
