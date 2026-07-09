@@ -50,7 +50,9 @@ function updateCounts() {
   document.querySelector(".count-all").textContent = total;
   document.querySelector(".count-pending").textContent = total - completed;
   document.querySelector(".count-completed").textContent = completed;
-  document.getElementById("emptyState").classList.toggle("visible", total === 0);
+  document
+    .getElementById("emptyState")
+    .classList.toggle("visible", total === 0);
 }
 
 document.querySelectorAll('.task input[type="checkbox"]').forEach((cb) => {

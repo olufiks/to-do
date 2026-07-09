@@ -102,6 +102,7 @@ body {
   border-radius: 20px;
   color: white;
   position: relative;
+  overflow: hidden;
 }
 
 .card1 {
